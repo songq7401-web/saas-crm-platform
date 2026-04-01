@@ -1,0 +1,34 @@
+admin:
+  password: "admin2026"
+  role: admin
+merchants:
+  M001:
+    password: "shop001"
+    company_name: "优衣坊服装"
+  M002:
+    password: "shop002"
+    company_name: "鲜味火锅"
+  M003:
+    password: "shop003"
+    company_name: "极速配送"
+  M004:
+    password: "shop004"
+    company_name: "美颜护肤坊"
+  M005:
+    password: "shop005"
+    company_name: "悦动健身"
+  M006:
+    password: "shop006"
+    company_name: "晨光书店"
+  M007:
+    password: "shop007"
+    company_name: "云端科技"
+  M008:
+    password: "shop008"
+    company_name: "乐享餐饮"
+  M009:
+    password: "shop009"
+    company_name: "优品百货"
+  M010:
+    password: "shop010"
+    company_name: "星辰影视"

@@ -1,0 +1,36 @@
+# 商户分析配置
+
+risk_scorer:
+  weights:
+    login_activity: 0.25
+    feature_depth: 0.20
+    payment_health: 0.20
+    nps_satisfaction: 0.20
+    ticket_burden: 0.15
+  contract_urgency_days: 60
+  contract_urgency_multiplier: 1.2
+  risk_thresholds:
+    high: 70
+    medium: 40
+
+clv_model:
+  forecast_months: 24
+  sigmoid_k: 0.08
+  sigmoid_center: 50
+  intervention_clv_threshold: 1000
+  intervention_risk_threshold: 70
+
+retention_strategy:
+  clv_thresholds:
+    high: 20000
+    medium: 5000
+  deadlines_hours:
+    P0: 24
+    P1: 48
+    P2: 72
+    P3: 168
+
+alert_engine:
+  risk_threshold: 70
+  contract_warning_days: 30
+  payment_overdue_threshold: 7

@@ -1,0 +1,11 @@
+merchant_id,company_name,plan_type,monthly_revenue,contract_start_date,contract_end_date,contract_months,login_count_30d,feature_used_count,support_tickets_30d,payment_overdue_days,nps_score,team_size,onboarding_complete,last_login_days_ago
+M001,优衣坊服装,pro,5500,2024-04-01,2026-04-25,24,2,3,8,15,4,12,True,18
+M002,鲜味火锅,enterprise,18000,2024-01-15,2026-05-10,24,25,12,1,0,9,35,True,1
+M003,极速配送,basic,800,2025-10-01,2026-04-20,6,1,2,10,20,3,5,False,25
+M004,美颜护肤坊,pro,7200,2024-06-01,2026-06-01,24,18,10,2,0,8,20,True,3
+M005,悦动健身,enterprise,25000,2023-12-01,2025-12-01,24,30,15,0,0,10,60,True,1
+M006,晨光书店,basic,1200,2025-09-01,2026-03-01,6,3,4,3,5,6,8,True,12
+M007,云端科技,pro,4500,2025-05-01,2026-05-01,12,12,8,2,0,8,18,True,5
+M008,乐享餐饮,enterprise,12000,2024-08-01,2026-08-01,24,20,11,1,0,9,40,True,2
+M009,优品百货,basic,600,2025-11-01,2026-04-15,5,0,1,12,30,2,4,False,35
+M010,星辰影视,pro,3800,2025-07-01,2026-07-01,12,8,6,3,2,7,15,True,7

@@ -1,0 +1,36 @@
+# 消费者分析配置
+
+rfm_engine:
+  r_thresholds: [7, 30, 60, 90]   # ≤7=5, ≤30=4, ≤60=3, ≤90=2, >90=1
+  f_thresholds: [10, 6, 3, 1]     # ≥10=5, ≥6=4, ≥3=3, ≥1=2, =0=1
+  m_thresholds: [2000, 800, 300, 100]  # ≥2000=5, ≥800=4, ≥300=3, ≥100=2, <100=1
+  weights:
+    r: 0.35
+    f: 0.35
+    m: 0.30
+
+lifecycle_tagger:
+  new_customer_days: 30
+  growth_max_days: 90
+  active_max_last_purchase: 30
+  active_min_purchases: 3
+  silent_min_days: 31
+  silent_max_days: 60
+  churn_warning_min_days: 61
+  churn_warning_max_days: 90
+
+churn_predictor:
+  weights:
+    recency: 0.35
+    frequency: 0.25
+    monetary: 0.20
+    complaint_refund: 0.15
+    coupon_dependency: 0.05
+  churn_thresholds:
+    high: 70
+    medium: 40
+
+segment_strategy:
+  vip_min_r: 4
+  vip_min_f: 4
+  vip_min_m: 4
